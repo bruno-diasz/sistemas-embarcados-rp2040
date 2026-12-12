@@ -1,0 +1,39 @@
+# Artefatos de compilação (CMake / Pico SDK)
+build/
+**/build/
+output/
+**/output/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Binários gerados para Raspberry Pi Pico
+*.uf2
+*.elf
+*.elf.map
+*.bin
+*.hex
+*.dis
+*.o
+*.a
+*.d
+
+# Arquivos compactados e backups
+*.zip
+*.tar.gz
+
+# Configurações locais de IDE e extensões
+.vscode/
+**/.vscode/
+.idea/
+.micropico
+**/.micropico
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
